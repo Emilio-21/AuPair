@@ -625,3 +625,170 @@ body[data-underline="off"] .hero h1 .hl::after { display: none; }
 .wa-float:hover { transform: scale(1.08); }
 .wa-float svg { width: 30px; height: 30px; }
 @keyframes wa-pop { from { transform: scale(0); } to { transform: scale(1); } }
+
+/* ============================================================
+   RESPONSIVE FIXES — móvil / tablet
+   ============================================================ */
+
+/* Evitar scroll horizontal por descendientes anchos en grids */
+.hero-grid > *,
+.quees-grid > *,
+.benefits-grid > *,
+.steps-grid > *,
+.dest-grid > *,
+.testi-grid > *,
+.footer-grid > *,
+.country-hero-grid > *,
+.reqs-split > *,
+.includes-grid > *,
+.lead-card > * { min-width: 0; }
+
+img, svg, video { max-width: 100%; height: auto; }
+
+/* ---- Tablet (≤ 1024px) ---- */
+@media (max-width: 1024px) {
+  html { scroll-padding-top: 80px; }
+  .hero { padding-top: 110px; }
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); }
+  .hero-visual .f-top { left: -8px; }
+  .hero-visual .f-bot { right: -8px; }
+}
+
+/* ---- Móvil grande (≤ 880px) ---- */
+@media (max-width: 880px) {
+  :root { --gutter: clamp(16px, 5vw, 32px); }
+  html { scroll-padding-top: 72px; }
+
+  .nav { padding-block: 12px; }
+  .nav.scrolled { padding-block: 8px; }
+  .brand img.brand-logo,
+  .nav.scrolled .brand img.brand-logo { height: 38px; }
+
+  .hero { padding-top: 100px; padding-bottom: clamp(40px, 8vw, 80px); }
+  .hero h1 { font-size: clamp(2.2rem, 8vw, 3.4rem); margin-top: 16px; }
+  .hero p.lead { font-size: 1.08rem; margin-top: 18px; }
+  .hero-cta { margin-top: 24px; }
+  .hero-cta .btn { flex: 1 1 auto; min-width: 0; }
+  .hero-trust { margin-top: 26px; justify-content: center; }
+
+  /* Floats del hero: dentro de los márgenes en móvil */
+  .hero-visual { max-width: min(420px, 86vw); }
+  .hero-visual .f-top { left: 0; top: 14px; padding: 10px 12px; }
+  .hero-visual .f-bot { right: 0; bottom: 16px; padding: 10px 12px; }
+  .hero-visual .f-flag { right: 12px; top: -10px; padding: 8px 12px; font-size: .85rem; }
+  .hero-visual .float b { font-size: .95rem; }
+  .hero-visual .float small { font-size: .76rem; }
+  .hero-visual .float .ic { width: 34px; height: 34px; }
+
+  /* Quees: badge no se sale */
+  .quees-visual .badge-23 { right: 8px; bottom: -16px; padding: 14px 20px; }
+  .quees-visual .badge-23 b { font-size: 2rem; }
+
+  /* Sección común */
+  .section-head h2 { font-size: clamp(1.8rem, 5.5vw, 2.6rem); }
+  .section-head p { font-size: 1rem; }
+
+  /* Lead card */
+  .lead-card { border-radius: var(--r-lg); }
+  .lead-info, .lead-form { padding: 28px 22px; }
+
+  /* Country hero stipend dentro de pantalla */
+  .country-hero { padding-top: 100px; }
+  .country-hero h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); }
+  .country-hero-visual { max-width: min(420px, 86vw); margin-inline: auto; }
+  .country-hero-visual .stipend { left: 0; bottom: -14px; padding: 14px 18px; }
+  .country-hero-visual .stipend b { font-size: 1.5rem; }
+  .country-facts { max-width: 100%; }
+}
+
+/* ---- Steps intermedio (520–880px): 2 columnas sin conectores ---- */
+@media (max-width: 880px) {
+  .steps-grid { gap: 16px; }
+  .step { padding: 24px 20px; }
+}
+
+/* ---- Móvil chico (≤ 560px) ---- */
+@media (max-width: 560px) {
+  :root { --gutter: 16px; }
+
+  .nav .wrap { gap: 12px; }
+  .brand img.brand-logo,
+  .nav.scrolled .brand img.brand-logo { height: 34px; }
+
+  .hero h1 { font-size: clamp(2rem, 9vw, 2.8rem); line-height: 1.08; }
+  .hero h1 .hl { white-space: normal; }
+  .hero p.lead { font-size: 1rem; }
+  .hero-cta { flex-direction: column; align-items: stretch; }
+  .hero-cta .btn { width: 100%; }
+  .btn-lg { padding: 15px 24px; font-size: 1rem; }
+
+  /* Avatares del trust más compactos */
+  .hero-trust .avatars .av { width: 36px; height: 36px; border-width: 2px; margin-left: -10px; }
+  .hero-trust small { font-size: .85rem; }
+
+  /* Quees */
+  .quees p.big { font-size: 1.1rem; }
+  .quees-visual .badge-23 { right: 0; padding: 12px 16px; }
+  .quees-visual .badge-23 b { font-size: 1.6rem; }
+  .quees-visual .badge-23 small { font-size: .72rem; }
+
+  /* Marquee más liviano */
+  .marquee-track { gap: 32px; }
+  .marquee-track span { font-size: 1rem; }
+
+  /* Destinos: 1 columna en pantallas muy chicas */
+  .dest-grid { grid-template-columns: 1fr; gap: 14px; }
+  .dest { aspect-ratio: 16/10; padding: 18px; }
+  .dest h3 { font-size: 1.3rem; }
+
+  /* Testimonios */
+  .testi-card { padding: 24px 20px; }
+  .testi-card p { font-size: 1rem; }
+
+  /* Formulario: una columna */
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+  .lead-form h3 { font-size: 1.3rem; }
+  .lead-info h2 { font-size: clamp(1.7rem, 6vw, 2.2rem); }
+
+  /* Why */
+  .why .stats { grid-template-columns: 1fr; }
+  .why .stat { padding: 20px; }
+  .why .aval { height: 52px; padding: 10px 14px; }
+  .why .aval img { max-width: 130px; }
+
+  /* Footer */
+  .footer-bottom { flex-direction: column; text-align: center; gap: 12px; }
+
+  /* WhatsApp y panel: evitar overlap con CTA */
+  .wa-float { width: 52px; height: 52px; bottom: 16px; right: 16px; }
+  .wa-float svg { width: 26px; height: 26px; }
+
+  /* Menú móvil: padding superior considerando nav más chico */
+  .mobile-menu { padding-top: 80px; }
+  .mobile-menu a { font-size: 1.25rem; padding: 12px 0; }
+
+  /* USA: timeline ya colapsa, ajustar tamaños */
+  .country-hero-visual .stipend b { font-size: 1.3rem; }
+  .country-hero-visual .stipend small { font-size: .72rem; }
+  .country-facts { grid-template-columns: 1fr; }
+
+  /* Brand small text (subtítulo) oculto si existe */
+  .brand small { display: none; }
+}
+
+/* ---- Pantallas muy pequeñas (≤ 380px): ajustes finos ---- */
+@media (max-width: 380px) {
+  .hero h1 { font-size: 1.85rem; }
+  .section-head h2 { font-size: 1.7rem; }
+  .nav-actions { gap: 6px; }
+}
+
+/* ---- Panel de tweaks: ocultar en móvil para no tapar CTA ---- */
+@media (max-width: 720px) {
+  .twk-panel { display: none !important; }
+}
+
+/* ---- Tweaks panel en tablet: que no tape el WhatsApp ---- */
+@media (max-width: 1024px) and (min-width: 721px) {
+  .wa-float { bottom: 90px; }
+}
