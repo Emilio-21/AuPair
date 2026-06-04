@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Au Pair Mexico — Vive la experiencia de tu vida</title>
+<meta name="description" content="Vive 1 año en el extranjero como Au Pair: cuida niños, aprende un idioma y descubre el mundo. 23 años de experiencia. USA, Europa y más." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Poppins:wght@600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ========================== NAV ========================== -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Au Pair Mexico inicio">
+      <img class="brand-logo" src="assets/logo.png" alt="Au Pair Mexico" />
+    </a>
+    <nav class="nav-links">
+      <a href="#quees">¿Qué es?</a>
+      <a href="#como">Cómo funciona</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#destinos">Destinos</a>
+      <a href="#testimonios">Testimonios</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-login" href="#">Iniciar sesión</a>
+      <a class="btn btn-primary" href="#informes">Solicita informes</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#quees">¿Qué es ser Au Pair?</a>
+  <a href="#como">Cómo funciona</a>
+  <a href="#beneficios">Beneficios</a>
+  <a href="#destinos">Destinos</a>
+  <a href="#testimonios">Testimonios</a>
+  <a class="btn btn-primary btn-lg" href="#informes">Solicita informes</a>
+</div>
+
+<!-- ========================== HERO ========================== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-col">
+        <span class="eyebrow">Intercambio cultural · 18 a 25 años</span>
+        <h1>Explora el mundo<br />como <span class="hl">Au&nbsp;Pair</span></h1>
+        <p class="lead">Vive un año con una familia anfitriona en el extranjero, cuida a sus niños y regresa con un idioma nuevo, amigos de todo el mundo y la mejor historia para contar.</p>
+        <div class="hero-cta">
+          <a class="btn btn-coral btn-lg" href="#informes">Quiero ser Au Pair <i data-lucide="arrow-right"></i></a>
+          <a class="btn btn-ghost btn-lg" href="#quees">¿Qué es ser Au Pair?</a>
+        </div>
+        <div class="hero-trust">
+          <div class="avatars">
+            <img class="av" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+            <img class="av" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&h=120&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+            <img class="av" src="https://images.unsplash.com/photo-1530785602389-07594beb8b73?w=120&h=120&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+            <img class="av" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=120&h=120&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+          </div>
+          <small>
+            <span class="stars" aria-hidden="true">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </span><br />
+            <b>+5,000 jóvenes</b> ya vivieron la experiencia
+          </small>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-stack" id="heroStack" aria-label="Galería de Au Pairs">
+          <div class="hs-card"><img src="assets/aupair-2.png" alt="Au pair frente a la Estatua de la Libertad" loading="lazy" /></div>
+          <div class="hs-card"><img src="assets/aupair-1.png" alt="Au pair cargando feliz a un niño" loading="lazy" /></div>
+          <div class="hs-card"><img src="assets/aupair-5.png" alt="Au pair con flores explorando Seattle" loading="lazy" /></div>
+          <div class="hs-card"><img src="assets/aupair-3.png" alt="Au pair caminando por Nueva York" loading="lazy" /></div>
+        </div>
+        <div class="float f-flag"><span class="flag"></span> USA · Europa</div>
+        <div class="float f-top">
+          <span class="ic"><i data-lucide="languages"></i></span>
+          <div><b>Idioma real</b><small>inmersión total</small></div>
+        </div>
+        <div class="float f-bot">
+          <span class="ic"><i data-lucide="home"></i></span>
+          <div><b>Hospedaje + comida</b><small>+ apoyo económico</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Marquee de países -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Estados Unidos</span><span>Francia</span><span>Alemania</span><span>Bélgica</span><span>Italia</span><span>Suiza</span><span>Holanda</span><span>España</span><span>China</span>
+        <span>Estados Unidos</span><span>Francia</span><span>Alemania</span><span>Bélgica</span><span>Italia</span><span>Suiza</span><span>Holanda</span><span>España</span><span>China</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== QUÉ ES ========================== -->
+<section class="section quees" id="quees">
+  <div class="wrap">
+    <div class="quees-grid">
+      <div class="quees-visual reveal">
+        <img class="main-ph" src="assets/aupair-4.png" alt="Au pair feliz con dos niños de la familia anfitriona" loading="lazy" />
+        <div class="badge-23">
+          <b>23</b>
+          <small>años de experiencia</small>
+        </div>
+      </div>
+      <div class="quees-text">
+        <span class="eyebrow reveal">¿Qué es ser Au Pair?</span>
+        <h2 class="reveal d1" style="font-size:clamp(2.1rem,4.4vw,3.4rem);margin-top:16px;">Vives con una familia, cuidas a sus niños y el mundo se vuelve tu salón de clases</h2>
+        <p class="big reveal d2">Ser Au Pair es vivir en el extranjero con una <b>familia anfitriona</b> cuidando a sus hijos, a cambio de <b>alojamiento, comida y un apoyo económico</b> mensual.</p>
+        <p class="reveal d3" style="color:var(--ink-soft);margin-top:16px;font-size:1.08rem;">Aprendes un nuevo idioma en la vida real, conoces otra cultura desde adentro y haces amigos internacionales que duran para siempre.</p>
+        <div class="tags reveal d3">
+          <span class="chip"><i data-lucide="home"></i> Alojamiento incluido</span>
+          <span class="chip"><i data-lucide="utensils"></i> Comida incluida</span>
+          <span class="chip"><i data-lucide="wallet"></i> Apoyo económico</span>
+          <span class="chip"><i data-lucide="graduation-cap"></i> Cursos de idioma</span>
+        </div>
+        <p class="hashtag reveal d4">#AuPairízate</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== CÓMO FUNCIONA ========================== -->
+<section class="section" id="como">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>De tu sala a otro continente en 4 pasos</h2>
+      <p>Te acompañamos en todo el proceso, desde que llenas el formulario hasta que aterrizas con tu familia anfitriona.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step reveal d1">
+        <span class="num">1</span>
+        <h3>Aplica</h3>
+        <p>Llena el formulario y un asesor te contacta para resolver todas tus dudas sin compromiso.</p>
+      </div>
+      <div class="step reveal d2">
+        <span class="num">2</span>
+        <h3>Arma tu perfil</h3>
+        <p>Creamos juntos tu perfil de Au Pair y elegimos el país que mejor va contigo.</p>
+      </div>
+      <div class="step reveal d3">
+        <span class="num">3</span>
+        <h3>Match con tu familia</h3>
+        <p>Conoces familias anfitrionas por videollamada hasta encontrar tu match ideal.</p>
+      </div>
+      <div class="step reveal d4">
+        <span class="num">4</span>
+        <h3>¡Despega!</h3>
+        <p>Te ayudamos con visa y vuelo. Llegas acompañada y con soporte durante todo tu año.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== BENEFICIOS ========================== -->
+<section class="section benefits" id="beneficios">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Beneficios de ser Au Pair</span>
+      <h2>Un año que te cambia para siempre</h2>
+      <p>No es solo viajar: es crecer, ganar independencia y volver siendo una mejor versión de ti.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit reveal d1">
+        <span class="ic"><i data-lucide="sprout"></i></span>
+        <h3>Crece personalmente</h3>
+        <p>Ganas independencia, madurez y seguridad viviendo por tu cuenta en otro país.</p>
+      </div>
+      <div class="benefit reveal d2">
+        <span class="ic"><i data-lucide="plane"></i></span>
+        <h3>Viaja y vive en otro país</h3>
+        <p>Recorre ciudades y paisajes nuevos cada fin de semana durante todo tu año.</p>
+      </div>
+      <div class="benefit reveal d3">
+        <span class="ic"><i data-lucide="users"></i></span>
+        <h3>Haz amigos del mundo</h3>
+        <p>Conoces au pairs de todos los continentes y formas una red que dura toda la vida.</p>
+      </div>
+      <div class="benefit reveal d1">
+        <span class="ic"><i data-lucide="heart-handshake"></i></span>
+        <h3>Gana una segunda familia</h3>
+        <p>Tu familia anfitriona te recibe como una más y te acompaña en cada momento.</p>
+      </div>
+      <div class="benefit reveal d2">
+        <span class="ic"><i data-lucide="languages"></i></span>
+        <h3>Perfecciona otro idioma</h3>
+        <p>Inmersión total las 24 horas: aprendes de verdad, no en un salón de clases.</p>
+      </div>
+      <div class="benefit reveal d3">
+        <span class="ic"><i data-lucide="globe"></i></span>
+        <h3>Conoce otras culturas</h3>
+        <p>Vives tradiciones, comida y costumbres desde adentro, no como turista.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== POR QUÉ APM ========================== -->
+<section class="section" id="porque">
+  <div class="wrap">
+    <div class="why">
+      <div class="wrap why-inner" style="padding-block:clamp(48px,6vw,84px);">
+        <div class="why-text">
+          <span class="eyebrow">¿Por qué Au Pair Mexico®?</span>
+          <h2>23 años abriéndole el mundo a jóvenes mexicanas</h2>
+          <p>Somos una empresa de intercambio cultural avalada internacionalmente. Acompañamos a cada Au Pair antes, durante y después de su viaje — nunca estás sola.</p>
+          <div class="avals reveal">
+            <div class="aval"><img src="assets/aval-iapa.png" alt="IAPA — International Au Pair Association" /></div>
+            <div class="aval"><img src="assets/aval-amaap.png" alt="AMAAP — Asociación Mexicana de Agencias Au Pair" /></div>
+            <div class="aval"><img src="assets/aval-wyse.png" alt="WYSE Travel Confederation" /></div>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat reveal d1"><b>23</b><span>años de experiencia</span></div>
+          <div class="stat reveal d2"><b>+5K</b><span>au pairs colocadas</span></div>
+          <div class="stat reveal d3"><b>9</b><span>países disponibles</span></div>
+          <div class="stat reveal d4"><b>100%</b><span>acompañamiento</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== DESTINOS ========================== -->
+<section class="section" id="destinos">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Nuestros destinos</span>
+      <h2>Elige dónde empieza tu historia</h2>
+      <p>Nueve destinos en América, Europa y Asia. Cada uno con su propio idioma, cultura y aventura esperándote.</p>
+    </div>
+    <div class="dest-grid">
+      <a class="dest reveal d1" href="usa.html">
+        <img class="dest-img" src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        <span class="flag">🇺🇸</span>
+        <h3>Estados Unidos</h3>
+        <span class="go">Ver programa <i data-lucide="arrow-right"></i></span>
+      </a>
+      <a class="dest reveal d2" href="#informes">
+        <img class="dest-img" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        <span class="flag">🇫🇷</span>
+        <h3>Francia</h3>
+        <span class="go">Ver programa <i data-lucide="arrow-right"></i></span>
+      </a>
+      <a class="dest reveal d3" href="#informes">
+        <img class="dest-img" src="https://images.unsplash.com/photo-1560969184-10fe8719e047?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        <span class="flag">🇩🇪</span>
+        <h3>Alemania</h3>
+        <span class="go">Ver programa <i data-lucide="arrow-right"></i></span>
+      </a>
+      <a class="dest reveal d4" href="#informes">
+        <img class="dest-img" src="https://images.unsplash.com/photo-1559113202-c916b8e44373?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        <span class="flag">🇧🇪</span>
+        <h3>Bélgica</h3>
+        <span class="go">Ver programa <i data-lucide="arrow-right"></i></span>
+      </a>
+      <a class="dest reveal d1" href="#informes">
+        <img class="dest-img" src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        <span class="flag">🇮🇹</span>
+        <h3>Italia</h3>
+        <span class="go">Ver programa <i data-lucide="arrow-right"></i></span>
+      </a>
+      <a class="dest reveal d2" href="#informes">
+        <img class="dest-img" src="https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        <span class="flag">🇨🇭</span>
+        <h3>Suiza</h3>
+        <span class="go">Ver programa <i data-lucide="arrow-right"></i></span>
+      </a>
+      <a class="dest reveal d3" href="#informes">
+        <img class="dest-img" src="https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        <span class="flag">🇳🇱</span>
+        <h3>Holanda</h3>
+        <span class="go">Ver programa <i data-lucide="arrow-right"></i></span>
+      </a>
+      <a class="dest reveal d4" href="#informes">
+        <img class="dest-img" src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        <span class="flag">🇪🇸</span>
+        <h3>España</h3>
+        <span class="go">Ver programa <i data-lucide="arrow-right"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== TESTIMONIOS ========================== -->
+<section class="section testi" id="testimonios">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Testimonios</span>
+      <h2>Historias que empezaron con un "y si me animo"</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal d1">
+        <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <p>"Llegué a USA sin saber qué esperar y volví con un inglés que jamás imaginé, una familia que adoro y la mejor experiencia de mi vida."</p>
+        <div class="who"><img class="av" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&h=120&q=80&auto=format&fit=crop" alt="" loading="lazy" /><div><b>Regina M.</b><small>Au Pair en Boston 🇺🇸</small></div></div>
+      </div>
+      <div class="testi-card reveal d2">
+        <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <p>"Au Pair Mexico me acompañó en todo: la visa, el vuelo, el match con mi familia. Nunca me sentí sola. Hoy hablo francés y viajé por toda Europa."</p>
+        <div class="who"><img class="av" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&q=80&auto=format&fit=crop" alt="" loading="lazy" /><div><b>Valeria T.</b><small>Au Pair en Lyon 🇫🇷</small></div></div>
+      </div>
+      <div class="testi-card reveal d3">
+        <span class="stars" aria-hidden="true"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+        <p>"Fue el mejor año de mi vida. Crecí muchísimo, gané independencia y mi familia anfitriona sigue siendo mi segunda familia hasta hoy."</p>
+        <div class="who"><img class="av" src="https://images.unsplash.com/photo-1530785602389-07594beb8b73?w=120&h=120&q=80&auto=format&fit=crop" alt="" loading="lazy" /><div><b>Daniela R.</b><small>Au Pair en Múnich 🇩🇪</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== LEAD / FORM ========================== -->
+<section class="section lead" id="informes">
+  <div class="wrap">
+    <div class="lead-card reveal">
+      <div class="lead-info">
+        <span class="eyebrow">Solicita informes gratis</span>
+        <h2>Da el primer paso hacia tu año en el extranjero</h2>
+        <p>Déjanos tus datos y un asesor te contactará para platicarte todo, sin costo ni compromiso.</p>
+        <ul class="lead-reqs">
+          <li><span class="check"><i data-lucide="check"></i></span> Mujeres entre 18 y 25 años</li>
+          <li><span class="check"><i data-lucide="check"></i></span> Solteras y sin hijos</li>
+          <li><span class="check"><i data-lucide="check"></i></span> Con ganas de vivir una aventura</li>
+          <li><span class="check"><i data-lucide="check"></i></span> No necesitas dominar el idioma</li>
+        </ul>
+      </div>
+      <div class="lead-form">
+        <form id="leadForm" novalidate>
+          <h3>Recibe información</h3>
+          <p class="sub">Respuesta en menos de 24 horas hábiles.</p>
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+            <span class="err">Escribe tu nombre.</span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" placeholder="tu@correo.com" required />
+              <span class="err">Correo no válido.</span>
+            </div>
+            <div class="field">
+              <label for="tel">WhatsApp</label>
+              <input id="tel" name="tel" type="tel" placeholder="55 1234 5678" required />
+              <span class="err">Escribe tu teléfono.</span>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="pais">Destino de interés</label>
+              <select id="pais" name="pais" required>
+                <option value="">Elige un país</option>
+                <option>Estados Unidos</option><option>Francia</option><option>Alemania</option>
+                <option>Bélgica</option><option>Italia</option><option>Suiza</option>
+                <option>Holanda</option><option>España</option><option>China</option>
+                <option>Aún no lo sé</option>
+              </select>
+              <span class="err">Elige una opción.</span>
+            </div>
+            <div class="field">
+              <label for="ingles">Nivel de inglés</label>
+              <select id="ingles" name="ingles" required>
+                <option value="">Selecciona</option>
+                <option>Básico</option><option>Intermedio</option><option>Avanzado</option>
+              </select>
+              <span class="err">Elige una opción.</span>
+            </div>
+          </div>
+          <label class="consent">
+            <input type="checkbox" id="consent" required />
+            <span>Confirmo tener entre 18 y 25 años, ser soltera sin hijos, y acepto el aviso de privacidad.</span>
+          </label>
+          <button class="btn btn-coral btn-lg" type="submit">Solicitar informes <i data-lucide="send"></i></button>
+          <p class="legal">🔒 Tus datos están seguros y no se comparten con terceros.</p>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="ic"><i data-lucide="party-popper"></i></div>
+          <h3>¡Gracias! 🎉</h3>
+          <p>Recibimos tus datos y un asesor te contactará muy pronto. Revisa tu WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== FOOTER ========================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="index.html">
+          <span class="footer-logo-chip"><img src="assets/logo.png" alt="Au Pair Mexico" /></span>
+        </a>
+        <p>Intercambio cultural en modalidad Au Pair. 23 años conectando jóvenes mexicanas con familias anfitrionas en todo el mundo.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5h-3c-2.2 0-4 1.8-4 4v2H7v4h3v6h4v-6h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.4 1.8 4.2 4 4.5V11c-1.5 0-2.9-.5-4-1.3v6.1c0 3.4-2.8 6.2-6.2 6.2S3.6 19.2 3.6 15.8 6.4 9.6 9.8 9.6c.4 0 .8 0 1.2.1v3.6c-.4-.2-.8-.3-1.2-.3-1.5 0-2.7 1.2-2.7 2.7s1.2 2.7 2.7 2.7 2.7-1.2 2.7-2.7V3H16z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8H3.7v12h2.8V8zM5.1 3.5A1.7 1.7 0 105.1 7a1.7 1.7 0 000-3.5zM20.3 20v-6.6c0-3.5-1.9-5.2-4.4-5.2-2 0-2.9 1.1-3.4 1.9V8H9.7v12h2.8v-6.3c0-1.7.6-2.8 2-2.8 1.3 0 1.9.9 1.9 2.8V20h2.9z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explora</h4>
+        <a href="#quees">¿Qué es ser Au Pair?</a>
+        <a href="#como">Cómo funciona</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#destinos">Destinos</a>
+        <a href="#testimonios">Testimonios</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <a href="tel:7773337816"><i data-lucide="phone" style="width:14px;height:14px;display:inline;vertical-align:-2px;margin-right:6px;"></i>777 333 7816</a>
+        <a href="https://wa.me/525522975237">WhatsApp 55 2297 5237</a>
+        <a href="mailto:servicioacliente@aupairmexico.com">servicioacliente@aupairmexico.com</a>
+        <p>Lun–Vie · 10:00 a 18:00</p>
+        <p>Antinea #4, Col. Delicias<br />Cuernavaca, Morelos, México</p>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Política de reembolso</a>
+        <a href="#">Aviso de privacidad</a>
+        <a href="#">Restricciones</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Au Pair Mexico®. Todos los derechos reservados.</span>
+      <div class="links">
+        <a href="#">Aviso de privacidad</a>
+        <a href="#">Términos</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/525522975237" aria-label="Escríbenos por WhatsApp">
+  <i data-lucide="message-circle"></i>
+</a>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="app.js"></script>
+
+<!-- Carrusel hero: baraja de tarjetas -->
+<script>
+(function () {
+  const stack = document.getElementById('heroStack');
+  if (!stack) return;
+  const cards = Array.from(stack.querySelectorAll('.hs-card'));
+  const n = cards.length;
+  if (n < 2) return;
+  const rots = [0, 3.5, -4, 2.5, -2.5];
+  const DELAY = 3200;
+  let top = 0, timer = null;
+
+  function rest(d) {
+    const rot = rots[d % rots.length];
+    return 'translateY(' + (d * 8) + 'px) scale(' + (1 - d * 0.045) + ') rotate(' + rot + 'deg)';
+  }
+
+  function layout(dealTop) {
+    cards.forEach((card, i) => {
+      const d = (i - top + n) % n;
+      card.style.zIndex = String(n - d);
+      if (d === 0 && dealTop) {
+        card.style.transition = 'none';
+        card.style.transform = 'translateY(-150px) scale(1.07) rotate(-13deg)';
+        card.style.opacity = '0';
+        void card.offsetWidth; // reflow
+        card.style.transition = '';
+        card.style.transform = rest(0);
+        card.style.opacity = '1';
+      } else {
+        card.style.transform = rest(d);
+        card.style.opacity = '1';
+      }
+    });
+  }
+
+  function tick() { top = (top + 1) % n; layout(true); }
+  function start() { timer = setInterval(tick, DELAY); }
+
+  layout(false);
+  start();
+  stack.addEventListener('mouseenter', () => clearInterval(timer));
+  stack.addEventListener('mouseleave', start);
+})();
+</script>
+
+<!-- ===================== TWEAKS (variaciones) ===================== -->
+<div id="tweaks-root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel">
+const TWEAK_DEFAULTS = {
+  theme: "turq",
+  headingFont: "Plus Jakarta Sans",
+  corners: "rounded",
+  heroLayout: "split",
+  underline: "on"
+};
+
+const THEME_LABELS = { turq: "Turquesa", warm: "Rosa marca", deep: "Azul profundo" };
+
+function TweakApp() {
+  const [t, setTweak] = useTweaks(TWEAK_DEFAULTS);
+
+  React.useEffect(() => {
+    const html = document.documentElement;
+    const body = document.body;
+    // Tema de color
+    if (t.theme === "turq") html.removeAttribute("data-theme");
+    else html.setAttribute("data-theme", t.theme);
+    // Tipografía de títulos
+    html.style.setProperty("--font-display", `'${t.headingFont}', sans-serif`);
+    // Esquinas
+    if (t.corners === "rounded") html.removeAttribute("data-corners");
+    else html.setAttribute("data-corners", t.corners);
+    // Hero
+    if (t.heroLayout === "split") body.removeAttribute("data-hero");
+    else body.setAttribute("data-hero", "centered");
+    // Subrayado
+    if (t.underline === "on") body.removeAttribute("data-underline");
+    else body.setAttribute("data-underline", "off");
+  }, [t]);
+
+  return (
+    <TweaksPanel title="Variaciones">
+      <TweakSection label="Color" />
+      <TweakColor
+        label="Tema"
+        value={t.theme === "turq" ? "#11b3c6" : t.theme === "warm" ? "#e6187f" : "#1f9bd6"}
+        options={["#11b3c6", "#e6187f", "#1f9bd6"]}
+        onChange={(v) => setTweak("theme", v === "#11b3c6" ? "turq" : v === "#e6187f" ? "warm" : "deep")}
+      />
+      <TweakRow label="">
+        <span style={{ fontSize: 12, color: "#64748b" }}>{THEME_LABELS[t.theme]}</span>
+      </TweakRow>
+
+      <TweakSection label="Tipografía de títulos" />
+      <TweakSelect
+        label="Fuente"
+        value={t.headingFont}
+        options={["Plus Jakarta Sans", "Poppins", "Sora"]}
+        onChange={(v) => setTweak("headingFont", v)}
+      />
+
+      <TweakSection label="Hero" />
+      <TweakRadio
+        label="Layout"
+        value={t.heroLayout}
+        options={["split", "centered"]}
+        onChange={(v) => setTweak("heroLayout", v)}
+      />
+      <TweakToggle
+        label="Subrayado del título"
+        value={t.underline === "on"}
+        onChange={(v) => setTweak("underline", v ? "on" : "off")}
+      />
+
+      <TweakSection label="Estilo" />
+      <TweakRadio
+        label="Esquinas"
+        value={t.corners}
+        options={["rounded", "soft", "sharp"]}
+        onChange={(v) => setTweak("corners", v)}
+      />
+    </TweaksPanel>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("tweaks-root")).render(<TweakApp />);
+</script>
+</body>
+</html>
